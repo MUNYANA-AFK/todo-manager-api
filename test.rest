@@ -1,0 +1,36 @@
+@baseUrl = http://localhost:3000
+
+### 1. 
+GET {{baseUrl}}/tasks
+
+### 2. 
+GET {{baseUrl}}/tasks/1
+
+### 3. 
+POST {{baseUrl}}/tasks
+Content-Type: application/json
+
+{
+  "title": "Connect backend to frontend",
+  "completed": false
+}
+
+### 4. 
+PUT {{baseUrl}}/tasks/1
+Content-Type: application/json
+
+{
+  "title": "Set up Express server (Updated)",
+  "completed": true
+}
+
+### 5. 
+PATCH {{baseUrl}}/tasks/1
+Content-Type: application/json
+
+{
+  "completed": false
+}
+
+### 6. 
+DELETE {{baseUrl}}/tasks/1
